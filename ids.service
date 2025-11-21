@@ -1,0 +1,12 @@
+[Unit]
+Description=Simple IDS service
+After=network.target
+
+[Service]
+Type=simple
+User=root
+ExecStart=/usr/bin/python3 /opt/ids/ids.py
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

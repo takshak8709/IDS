@@ -1,0 +1,9 @@
+{
+  "portscan_threshold": 10,
+  "portscan_window": 5,
+  "ddos_threshold": 100,
+  "ddos_window": 5,
+  "log_level": "INFO",
+  "auto_block": false,
+  "block_method": "iptables"
+}
